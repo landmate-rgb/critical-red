@@ -1,214 +1,120 @@
-@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
-
 /* =======================
    NIGHTCITY.IO STYLE THEMES
    =======================
 
    3 paletas temáticas inspiradas en Cyberpunk 2070:
-   - citinet: Interfaz C-NET / Ciudadela
+   - citinet: Interfaz C-NET / Ciudadela (cian + amarillo)
    - arasaka: Corporación Arasaka - Rojo/Escudo
    - netwatch: NetWatch - Operaciones/Ojos rojos
 ======================= */
 
-:root {
-	--sl-font-headings: 'Share Tech Mono', monospace;
-	--sl-font-body: system-ui, -apple-system, sans-serif;
-
-	/* Default: citinet theme (base) */
-	--sl-color-accent-low: #001f33;
-	--sl-color-accent: #00ffff;
-	--sl-color-accent-high: #e0ffff;
-
-	--sl-color-accent-magenta: #ff00ff;
-	--sl-color-accent-magenta-low: #330033;
-
-	--sl-color-white: #e0e0ff;
-	--sl-color-gray-1: #b0b0d0;
-	--sl-color-gray-2: #8080b0;
-	--sl-color-gray-3: #505090;
-	--sl-color-gray-4: #303060;
-	--sl-color-gray-5: #101030;
-	--sl-color-gray-6: #080820;
-	--sl-color-black: #000000;
-
-	/* Citinet base background */
-	--sl-color-background: #050510;
-	--sl-color-background-secondary: #0a0a15;
+:root,
+[data-cyber-theme='citinet'],
+[data-theme='dark'],
+[data-theme='light'] {
+	--sl-font: 'JetBrains Mono', monospace;
+	--sl-font-headings: 'Chakra Petch', sans-serif;
+	--sl-color-bg: #07080c;
+	--sl-color-bg-nav: #0b0d14;
+	--sl-color-bg-sidebar: #090b10;
+	--sl-color-bg-inline-code: #141824;
+	--sl-color-accent-low: rgba(0, 240, 255, 0.25);
+	--sl-color-accent: #00f0ff;
+	--sl-color-accent-high: #fcee0a;
+	--sl-color-white: #e2e8f0;
+	--sl-color-gray-1: #cbd5e1;
+	--sl-color-gray-2: #94a3b8;
+	--sl-color-gray-3: #64748b;
+	--sl-color-gray-4: #334155;
+	--sl-color-gray-5: #1e293b;
+	--sl-color-gray-6: #0f172a;
 }
 
-/* Theme: Arasaka Red */
-:root[data-cyber-theme='arasaka'] {
-	--sl-color-accent-low: #2a0000;
-	--sl-color-accent: #ff0000;
-	--sl-color-accent-high: #ff4d4d;
-
-	--sl-color-accent-magenta: #ff00ff;
-	--sl-color-accent-magenta-low: #660066;
-
-	--sl-color-white: #ffe0e0;
-	--sl-color-gray-1: #ffb0b0;
-	--sl-color-gray-2: #ff8080;
-	--sl-color-gray-3: #ff5050;
-	--sl-color-gray-4: #ff3030;
-	--sl-color-gray-5: #ff1010;
-	--sl-color-gray-6: #cc0000;
-	--sl-color-black: #ffffff;
-
-	/* Arasaka background - red-tinted */
-	--sl-color-background: #1a0a0a;
-	--sl-color-background-secondary: #2a0a0a;
+/* Tema ARASAKA RED */
+[data-cyber-theme='arasaka'] {
+	--sl-color-accent-low: rgba(255, 0, 60, 0.25);
+	--sl-color-accent: #ff003c;
+	--sl-color-accent-high: #ff8fa3;
 }
 
-/* Theme: Netwatch */
-:root[data-cyber-theme='netwatch'] {
-	--sl-color-accent-low: #001f3f;
-	--sl-color-accent: #00bfff;
-	--sl-color-accent-high: #7defff;
-
-	--sl-color-accent-magenta: #ff00ff;
-	--sl-color-accent-magenta-low: #660099;
-
-	--sl-color-white: #e0e0ff;
-	--sl-color-gray-1: #b0c0ff;
-	--sl-color-gray-2: #80a0ff;
-	--sl-color-gray-3: #5080ff;
-	--sl-color-gray-4: #3060ff;
-	--sl-color-gray-5: #1040ff;
-	--sl-color-gray-6: #0020cc;
-	--sl-color-black: #ffffff;
-
-	/* Netwatch background - blue/black */
-	--sl-color-background: #0a0a1a;
-	--sl-color-background-secondary: #101025;
+/* Tema NETWATCH OPS */
+[data-cyber-theme='netwatch'] {
+	--sl-color-accent-low: rgba(0, 255, 102, 0.25);
+	--sl-color-accent: #00ff66;
+	--sl-color-accent-high: #a3ffcb;
 }
 
-/* =======================
-   BODY AND TYPOGRAPHY
-   ======================= */
-
+/* Fondo con cuadrícula táctica */
 body {
-	font-family: 'Share Tech Mono', monospace;
-	background-color: var(--sl-color-background);
-	color: var(--sl-color-white);
-	transition: background-color 0.3s ease, color 0.3s ease;
+	background-color: var(--sl-color-bg);
+	background-image:
+		linear-gradient(to right, rgba(0, 240, 255, 0.04) 1px, transparent 1px),
+		linear-gradient(to bottom, rgba(0, 240, 255, 0.04) 1px, transparent 1px);
+	background-size: 32px 32px;
 }
-
-/* Tipografía monoespaciada solo a títulos/etiquetas críticas */
-h1,
-h2,
-h3,
-.site-title,
-.sl-color-white,
-.sl-color-black,
-.sl-color-accent,
-.sl-color-accent-low,
-.sl-color-accent-high {
-	font-family: 'Share Tech Mono', monospace;
-}
-
-h1,
-h2,
-h3 {
-	color: var(--sl-color-accent);
-}
-
-/* =======================
-   COMPONENTES DE TARJETAS
-   ======================= */
-
-.card,
-.sl-card {
-	border: 1px solid rgba(var(--sl-color-accent-rgb), 0.4);
-	background-color: var(--sl-color-background-secondary);
-	box-shadow: 
-		0 0 8px rgba(var(--sl-color-accent-rgb), 0.15),
-		0 4px 12px rgba(0, 0, 0, 0.4);
-	transition: 
-		border-color 0.2s ease,
-		box-shadow 0.2s ease,
-		background-color 0.3s ease;
-}
-
-.card:hover,
-.sl-card:hover {
-	border-color: rgba(var(--sl-color-accent-magenta-rgb), 0.6);
-	box-shadow: 
-		0 0 12px rgba(var(--sl-color-accent-magenta-rgb), 0.25),
-		0 4px 20px rgba(0, 0, 0, 0.5);
-	background-color: var(--sl-color-background);
-}
-
-/* Efecto glow sutil */
-.card:has(.sl-link:hover),
-.sl-card:has(.sl-link:hover) {
-	box-shadow: 
-		0 0 8px rgba(0, 255, 255, 0.2),
-		0 4px 16px rgba(255, 0, 255, 0.2);
-}
-
-/* =======================
-   THEME SELECTOR STYLES
-   ======================= */
-
-.cyber-theme-wrapper {
-	display: inline-flex;
-	align-items: center;
-	gap: 0.5rem;
-}
-
-.cyber-theme-wrapper select {
-	background-color: #0b0d14;
-	color: var(--sl-color-accent);
-	border: 1px solid var(--sl-color-accent);
-	font-family: 'JetBrains Mono', monospace;
-	font-size: 0.75rem;
-	padding: 0.35rem 0.6rem;
-	cursor: pointer;
+h1, h2, h3 {
 	text-transform: uppercase;
-	outline: none;
-	-webkit-appearance: none;
-	-moz-appearance: none;
-	position: relative;
+	letter-spacing: 0.08em;
 }
-
-.cyber-theme-wrapper select::after {
-	content: ' ▼';
-	position: absolute;
-	right: 0.8rem;
-	font-size: 0.5rem;
-	color: var(--sl-color-accent);
-	pointer-events: none;
+h1 {
+	color: var(--sl-color-accent) !important;
+	text-shadow: 0 0 12px var(--sl-color-accent-low);
 }
-
-.cyber-theme-wrapper select:hover {
+.sl-link-button {
+	border-radius: 0 !important;
+	text-transform: uppercase;
+	letter-spacing: 0.1em;
+	border: 1px solid var(--sl-color-accent) !important;
 	box-shadow: 0 0 10px var(--sl-color-accent-low);
+	transition: all 0.2s ease;
 }
-
-.cyber-theme-wrapper select:focus {
-	outline: 2px solid var(--sl-color-accent);
-	outline-offset: 2px;
+.sl-link-button:hover {
+	background-color: var(--sl-color-accent) !important;
+	color: #07080c !important;
 }
-
-/* Theme-specific adjustments for selector */
-.cyber-theme-wrapper select[value="arasaka"] {
-	color: #ff0000;
-	border-color: #ff0000;
+.card {
+	background-color: rgba(11, 13, 20, 0.85) !important;
+	border: 1px solid var(--sl-color-accent-low) !important;
+	border-left: 4px solid var(--sl-color-accent) !important;
+	border-radius: 0 !important;
+	transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
 }
-
-.cyber-theme-wrapper select[value="netwatch"] {
-	color: #00bfff;
-	border-color: #00bfff;
+.card:hover {
+	border-color: var(--sl-color-accent) !important;
+	box-shadow: 0 0 15px var(--sl-color-accent-low);
+	transform: translateY(-2px);
 }
-
-/* =======================
-   RESPONSIVE Y UTILIDADES
-   ======================= */
-
-@media (prefers-reduced-motion: reduce) {
-	*,
-	*::before,
-	*::after {
-		transition: none !important;
-		animation: none !important;
-	}
+.card .title {
+	color: #fcee0a !important;
+	font-family: var(--sl-font-headings);
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+}
+table {
+	border-collapse: collapse;
+	width: 100%;
+	border: 1px solid var(--sl-color-accent-low);
+}
+th {
+	background-color: var(--sl-color-accent-low) !important;
+	color: #fcee0a !important;
+	font-family: var(--sl-font-headings);
+	text-transform: uppercase;
+	border-bottom: 2px solid var(--sl-color-accent) !important;
+}
+td {
+	border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+blockquote {
+	border-left: 3px solid #fcee0a !important;
+	background-color: rgba(252, 238, 10, 0.05);
+	padding: 0.75rem 1rem;
+	font-style: normal;
+}
+header.header {
+	border-bottom: 1px solid var(--sl-color-accent-low);
+}
+site-search button {
+	border-radius: 0 !important;
+	border: 1px solid var(--sl-color-accent-low) !important;
 }

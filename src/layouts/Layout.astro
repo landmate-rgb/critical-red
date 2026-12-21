@@ -14,7 +14,7 @@ import { openGraph } from 'astro:seo';
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
-			href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap"
+			href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@400;700&display=swap"
 			rel="stylesheet"
 		/>
 		<link rel="stylesheet" href="/styles/custom.css" />
@@ -52,17 +52,6 @@ import { openGraph } from 'astro:seo';
 					</small>
 				</div>
 			</footer>
-
-			<script is:inline>
-				const select = document.getElementById('cyber-theme');
-				const savedTheme = localStorage.getItem('cyber-palette') || 'citinet';
-				document.documentElement.setAttribute('data-cyber-theme', savedTheme);
-				select.value = savedTheme;
-				select.addEventListener('change', (e) => {
-					const theme = e.target.value;
-					document.documentElement.setAttribute('data-cyber-theme', theme);
-					localStorage.setItem('cyber-palette', theme);
-				});
-			</script>
-		</body>
+		</div>
+	</body>
 </html>
