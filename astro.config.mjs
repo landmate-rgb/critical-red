@@ -1,0 +1,58 @@
+// @ts-check
+import { defineConfig } from 'astro/config';
+import starlight from '@astrojs/starlight';
+
+// https://astro.build/config
+export default defineConfig({
+	site: process.env.SITE_URL || 'https://landmate-rgb.github.io',
+	base: process.env.BASE_PATH || '/',
+	trailingSlash: 'always',
+	integrations: [
+		starlight({
+			title: 'Cyberpunk Critical Red',
+			description: 'Compendio de reglas del mod Cyberpunk Critical Red.',
+			customCss: ['./src/styles/custom.css'],
+			defaultLocale: 'root',
+			locales: {
+				root: {
+					label: 'Español',
+					lang: 'es',
+				},
+			},
+			sidebar: [
+				{
+					label: 'Inicio',
+					items: [{ autogenerate: { directory: 'Inicio' } }],
+				},
+				{
+					label: 'Reglas',
+					items: [{ autogenerate: { directory: 'Reglas' } }],
+				},
+				{
+					label: 'Personajes',
+					items: [{ autogenerate: { directory: 'Personajes' } }],
+				},
+				{
+					label: 'Equipo',
+					items: [{ autogenerate: { directory: 'Equipo' } }],
+				},
+				{
+					label: 'Roles',
+					items: [{ autogenerate: { directory: 'Roles' } }],
+				},
+				{
+					label: 'Cibernetica',
+					items: [{ autogenerate: { directory: 'Cibernetica' } }],
+				},
+				{
+					label: 'Descartes',
+					items: [{ autogenerate: { directory: 'Descartes' } }],
+				},
+				{
+					label: 'Netrunning',
+					items: [{ autogenerate: { directory: 'Netrunning' } }],
+				},
+			],
+		}),
+	],
+});

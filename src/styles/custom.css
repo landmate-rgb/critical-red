@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+:root {
+	--sl-font-headings: 'Share Tech Mono', monospace;
+	--sl-font-body: 'Share Tech Mono', monospace;
+
+	--sl-color-accent-low: #003333;
+	--sl-color-accent: #00ffff;
+	--sl-color-accent-high: #ffffff;
+
+	--sl-color-white: #e0e0ff;
+	--sl-color-gray-1: #b0b0d0;
+	--sl-color-gray-2: #8080b0;
+	--sl-color-gray-3: #505090;
+	--sl-color-gray-4: #303060;
+	--sl-color-gray-5: #101030;
+	--sl-color-gray-6: #080820;
+	--sl-color-black: #000000;
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: #003333;
+	--sl-color-accent: #00ffff;
+	--sl-color-accent-high: #ffffff;
+
+	--sl-color-white: #e0e0ff;
+	--sl-color-gray-1: #b0b0d0;
+	--sl-color-gray-2: #8080b0;
+	--sl-color-gray-3: #505090;
+	--sl-color-gray-4: #303060;
+	--sl-color-gray-5: #101030;
+	--sl-color-gray-6: #080820;
+	--sl-color-black: #000000;
+}
+
+body {
+	background-color: #050510;
+	color: #e0e0ff;
+}
+
+/* Tipografía monoespaciada en títulos y etiquetas */
+h1,
+h2,
+h3,
+.site-title,
+.sl-color-white {
+	font-family: 'Share Tech Mono', monospace;
+}
+
+/* Bordes luminosos sutiles en tarjetas */
+.card,
+.sl-card {
+	border: 1px solid rgba(0, 255, 255, 0.4);
+	box-shadow: 0 0 8px rgba(0, 255, 255, 0.15);
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover,
+.sl-card:hover {
+	border-color: rgba(255, 0, 255, 0.6);
+	box-shadow: 0 0 12px rgba(255, 0, 255, 0.25);
+}
