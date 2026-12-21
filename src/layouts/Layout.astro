@@ -1,0 +1,106 @@
+---
+import '../styles/custom.css';
+import { openGraph } from 'astro:seo';
+---
+
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="description" content="Compendio de reglas del mod Cyberpunk Critical Red" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        {openGraph()}
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="/styles/custom.css" />
+	</head>
+	<body>
+		<div class="page">
+			<header class="header">
+				<div class="header-container">
+					<nav>
+						<div class="theme-toggle"
+							id="themeToggle"
+							aria-label="Cambiar tema"
+							onclick="toggleTheme()">
+							<span class="toggle-label">Tema</span>
+							<span class="toggle-icon" id="toggleIcon"></span>
+						</div>
+						
+						<!-- Starlight sidebar trigger -->
+						<button class="sidebar-trigger" aria-label="Abrir navegación">
+							<span></span>
+						</button>
+					</nav>
+				</div>
+			</header>
+
+			<main class="main">
+				<slot />
+			</main>
+
+			<footer class="footer">
+				<div class="footer-container">
+					<small>
+						Cyberpunk Critical Red · Compendio de reglas del mod Cyberpunk 2020
+					</small>
+				</div>
+			</footer>
+
+			<script>
+				function toggleTheme() {
+					const html = document.documentElement;
+					const currentTheme = html.getAttribute('data-theme');
+					const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+					html.setAttribute('data-theme', newTheme);
+					localStorage.setItem('theme', newTheme);
+					
+					// Transición suave
+					html.style.transition = 'background-color 0.3s ease, color 0.3s ease';
+					setTimeout(() => {
+						html.style.transition = '';
+					}, 300);
+				}
+
+				// Cargar tema guardado o preferencia del sistema
+				document.addEventListener('DOMContentLoaded', () => {
+					const saved = localStorage.getItem('theme');
+					const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+					const html = document.documentElement;
+					
+					if (saved) {
+						html.setAttribute('data-theme', saved);
+					} else {
+						html.setAttribute('data-theme', prefersDark.matches ? 'dark' : 'light');
+					}
+					
+					// Actualizar icono
+					const icon = document.getElementById('toggleIcon');
+					if (html.getAttribute('data-theme') === 'dark') {
+						icon.style.background = 'rgba(0, 255, 255, 0.8)';
+						icon.title = 'Cambiar a modo claro';
+					} else {
+						icon.style.background = 'rgba(255, 0, 255, 0.8)';
+						icon.title = 'Cambiar a modo oscuro';
+					}
+					
+					// Observar cambios de preferencia del sistema
+					const themeMedia = window.matchMedia('(prefers-color-scheme: dark)');
+					themeMedia.addEventListener('change', (e) => {
+						if (!localStorage.getItem('theme')) {
+							html.setAttribute('data-theme', e.matches ? 'dark' : 'light');
+							if (icon) {
+								icon.style.background = e.matches ? 'rgba(0, 255, 255, 0.8)' : 'rgba(255, 0, 255, 0.8)';
+								icon.title = e.matches ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro';
+							}
+						}
+					});
+				});
+			</script>
+		</body>
+</html>
