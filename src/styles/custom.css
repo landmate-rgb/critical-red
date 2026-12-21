@@ -45,12 +45,12 @@
 }
 
 /* =======================
-   HOME PAGE BACKGROUND - FORCED
+   HOME PAGE BACKGROUND
    ======================= */
 
 /* Fondo de imagen para la página principal - rojos/negros/blancos */
 body {
-	background-image: url('/resources/fondo-V-red_02.jpg') !important;
+	background-image: url('/fondo-V-red_02.jpg') !important;
 	background-size: cover !important;
 	background-position: center !important;
 	background-repeat: no-repeat !important;
