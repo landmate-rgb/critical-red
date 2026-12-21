@@ -44,12 +44,72 @@
 	--sl-color-accent-high: #a3ffcb;
 }
 
-/* Fondo con cuadrícula táctica */
+/* =======================
+   HOME PAGE BACKGROUND
+   ======================= */
+
+.home {
+	background-image: url('/resources/fondo-V-red_02.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+}
+
+/* Fondo con cuadrícula táctica para la home */
+.home body {
+	background-color: transparent !important;
+	background-image: none !important;
+}
+
+/* =======================
+   LIGHT THEME - RED/BLACK/WHITE
+   ======================= */
+
+[data-theme='light'] {
+	--sl-color-bg: #0a0a0a;
+	--sl-color-bg-nav: #1a1a1a;
+	--sl-color-bg-sidebar: #121212;
+	--sl-color-bg-inline-code: #2a2a2a;
+	--sl-color-accent-low: rgba(255, 0, 0, 0.3);
+	--sl-color-accent: #ff0000;
+	--sl-color-accent-high: #ffffff;
+	--sl-color-white: #f0f0f0;
+	--sl-color-gray-1: #4a4a4a;
+	--sl-color-gray-2: #3a3a3a;
+	--sl-color-gray-3: #2a2a2a;
+	--sl-color-gray-4: #1a1a1a;
+	--sl-color-gray-5: #0f0f0f;
+	--sl-color-gray-6: #050505;
+}
+
+/* =======================
+   THEME OVERRIDES BY DATA ATTRIBUTE
+   ======================= */
+
+/* Tema ARASAKA RED */
+[data-cyber-theme='arasaka'] {
+	--sl-color-accent-low: rgba(255, 0, 60, 0.25);
+	--sl-color-accent: #ff003c;
+	--sl-color-accent-high: #ff8fa3;
+}
+
+/* Tema NETWATCH OPS */
+[data-cyber-theme='netwatch'] {
+	--sl-color-accent-low: rgba(0, 255, 102, 0.25);
+	--sl-color-accent: #00ff66;
+	--sl-color-accent-high: #a3ffcb;
+}
+
+/* =======================
+   FONDO CON CUADRÍCULA TÁCTICA
+   ======================= */
+
 body {
 	background-color: var(--sl-color-bg);
 	background-image:
-		linear-gradient(to right, rgba(0, 240, 255, 0.04) 1px, transparent 1px),
-		linear-gradient(to bottom, rgba(0, 240, 255, 0.04) 1px, transparent 1px);
+		linear-gradient(to right, rgba(255, 0, 0, 0.04) 1px, transparent 1px),
+		linear-gradient(to bottom, rgba(255, 0, 0, 0.04) 1px, transparent 1px);
 	background-size: 32px 32px;
 }
 h1, h2, h3 {
@@ -73,7 +133,7 @@ h1 {
 	color: #07080c !important;
 }
 .card {
-	background-color: rgba(11, 13, 20, 0.85) !important;
+	background-color: rgba(10, 10, 10, 0.85) !important;
 	border: 1px solid var(--sl-color-accent-low) !important;
 	border-left: 4px solid var(--sl-color-accent) !important;
 	border-radius: 0 !important;
@@ -85,7 +145,7 @@ h1 {
 	transform: translateY(-2px);
 }
 .card .title {
-	color: #fcee0a !important;
+	color: #ffffff !important;
 	font-family: var(--sl-font-headings);
 	text-transform: uppercase;
 	letter-spacing: 0.06em;
