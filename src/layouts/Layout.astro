@@ -4,7 +4,7 @@ import { openGraph } from 'astro:seo';
 ---
 
 <!DOCTYPE html>
-<html lang="es" data-theme="dark">
+<html lang="es">
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width" />
@@ -24,12 +24,13 @@ import { openGraph } from 'astro:seo';
 			<header class="header">
 				<div class="header-container">
 					<nav>
-						<div class="theme-toggle"
-							id="themeToggle"
-							aria-label="Cambiar tema"
-							onclick="toggleTheme()">
-							<span class="toggle-label">Tema</span>
-							<span class="toggle-icon" id="toggleIcon"></span>
+						<div class="cyber-theme-wrapper">
+							<label for="cyber-theme" class="sr-only">COLOR_MODE</label>
+							<select id="cyber-theme" aria-label="Selector de interfaz">
+								<option value="citinet">// CITINET_2070</option>
+								<option value="arasaka">// ARASAKA_RED</option>
+								<option value="netwatch">// NETWATCH_OPS</option>
+							</select>
 						</div>
 						
 						<!-- Starlight sidebar trigger -->
@@ -52,54 +53,15 @@ import { openGraph } from 'astro:seo';
 				</div>
 			</footer>
 
-			<script>
-				function toggleTheme() {
-					const html = document.documentElement;
-					const currentTheme = html.getAttribute('data-theme');
-					const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-					html.setAttribute('data-theme', newTheme);
-					localStorage.setItem('theme', newTheme);
-					
-					// Transición suave
-					html.style.transition = 'background-color 0.3s ease, color 0.3s ease';
-					setTimeout(() => {
-						html.style.transition = '';
-					}, 300);
-				}
-
-				// Cargar tema guardado o preferencia del sistema
-				document.addEventListener('DOMContentLoaded', () => {
-					const saved = localStorage.getItem('theme');
-					const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
-					const html = document.documentElement;
-					
-					if (saved) {
-						html.setAttribute('data-theme', saved);
-					} else {
-						html.setAttribute('data-theme', prefersDark.matches ? 'dark' : 'light');
-					}
-					
-					// Actualizar icono
-					const icon = document.getElementById('toggleIcon');
-					if (html.getAttribute('data-theme') === 'dark') {
-						icon.style.background = 'rgba(0, 255, 255, 0.8)';
-						icon.title = 'Cambiar a modo claro';
-					} else {
-						icon.style.background = 'rgba(255, 0, 255, 0.8)';
-						icon.title = 'Cambiar a modo oscuro';
-					}
-					
-					// Observar cambios de preferencia del sistema
-					const themeMedia = window.matchMedia('(prefers-color-scheme: dark)');
-					themeMedia.addEventListener('change', (e) => {
-						if (!localStorage.getItem('theme')) {
-							html.setAttribute('data-theme', e.matches ? 'dark' : 'light');
-							if (icon) {
-								icon.style.background = e.matches ? 'rgba(0, 255, 255, 0.8)' : 'rgba(255, 0, 255, 0.8)';
-								icon.title = e.matches ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro';
-							}
-						}
-					});
+			<script is:inline>
+				const select = document.getElementById('cyber-theme');
+				const savedTheme = localStorage.getItem('cyber-palette') || 'citinet';
+				document.documentElement.setAttribute('data-cyber-theme', savedTheme);
+				select.value = savedTheme;
+				select.addEventListener('change', (e) => {
+					const theme = e.target.value;
+					document.documentElement.setAttribute('data-cyber-theme', theme);
+					localStorage.setItem('cyber-palette', theme);
 				});
 			</script>
 		</body>
