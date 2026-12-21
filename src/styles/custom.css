@@ -45,21 +45,21 @@
 }
 
 /* =======================
-   HOME PAGE BACKGROUND
+   HOME PAGE BACKGROUND - FORCED
    ======================= */
 
-/* Fondo de imagen para la página principal - imagen ciberpunk rojos/negros/blancos */
+/* Fondo de imagen para la página principal - rojos/negros/blancos */
 body {
-	background-image: url('/resources/fondo-V-red_02.jpg');
-	background-size: cover;
-	background-position: center;
-	background-repeat: no-repeat;
-	background-attachment: fixed;
-	background-color: #0a0a0a;
+	background-image: url('/resources/fondo-V-red_02.jpg') !important;
+	background-size: cover !important;
+	background-position: center !important;
+	background-repeat: no-repeat !important;
+	background-attachment: fixed !important;
+	background-color: #0a0a0a !important;
 }
 
-/* Fondo con cuadrícula táctica (sobre la imagen) - solo para otros temas */
-:not(body) .body {
+/* Fondo con cuadrícula táctica - solo cuando NO es la homepage */
+html:not(.home) body {
 	background-image:
 		linear-gradient(to right, rgba(255, 0, 0, 0.04) 1px, transparent 1px),
 		linear-gradient(to bottom, rgba(255, 0, 0, 0.04) 1px, transparent 1px);
