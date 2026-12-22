@@ -1,3 +1,4 @@
+
 ---
 const themes = [
   { value: 'citinet', label: 'CitiNet' },
@@ -5,23 +6,43 @@ const themes = [
   { value: 'dataterm', label: 'Dataterm' },
 ];
 ---
+
 <div class="cyber-theme-select">
-  <label class="cyber-theme-select__label" for="cyber-theme">Interfaz</label>
-  <select id="cyber-theme" aria-label="Seleccionar tema visual">
-    {themes.map((theme) => <option value={theme.value}>{theme.label}</option>)}
+  <label class="cyber-theme-select__label">Interfaz</label>
+  <select class="cyber-theme-select__control" aria-label="Seleccionar tema visual">
+    {themes.map((theme) => (
+      <option value={theme.value}>{theme.label}</option>
+    ))}
   </select>
 </div>
+
 <script>
-  const select = document.querySelector<HTMLSelectElement>('#cyber-theme');
   const validThemes = ['citinet', 'arasaka', 'dataterm'];
-  if (select) {
-    const active = document.documentElement.dataset.cyberTheme || 'citinet';
-    select.value = active;
-    select.addEventListener('change', () => {
-      const theme = select.value;
-      if (!validThemes.includes(theme)) return;
-      document.documentElement.dataset.cyberTheme = theme;
-      try { localStorage.setItem('critical-red-theme', theme); } catch { /* almacenamiento no disponible */ }
+  const selectors = document.querySelectorAll<HTMLSelectElement>(
+    '.cyber-theme-select__control'
+  );
+
+  function applyTheme(theme: string) {
+    if (!validThemes.includes(theme)) return;
+
+    document.documentElement.dataset.cyberTheme = theme;
+
+    // Mantener sincronizados los selectores de escritorio y móvil.
+    selectors.forEach((selector) => {
+      selector.value = theme;
     });
+
+    try {
+      localStorage.setItem('critical-red-theme', theme);
+    } catch {
+      /* almacenamiento no disponible */
+    }
   }
+
+  const initialTheme = document.documentElement.dataset.cyberTheme || 'citinet';
+
+  selectors.forEach((selector) => {
+    selector.value = initialTheme;
+    selector.addEventListener('change', () => applyTheme(selector.value));
+  });
 </script>

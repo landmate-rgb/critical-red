@@ -80,12 +80,23 @@ header.header {
   color: var(--sl-color-gray-2) !important;
 }
 
+
 .sl-markdown-content table {
   display: table;
   width: 100%;
   border-collapse: collapse;
   border: 1px solid var(--sl-color-hairline);
+  background: var(--sl-color-bg);
 }
+
+.sl-markdown-content th,
+.sl-markdown-content td {
+  color: var(--sl-color-text);
+  border: 1px solid var(--sl-color-hairline);
+  padding: 0.65rem 0.8rem;
+  vertical-align: top;
+}
+
 .sl-markdown-content th {
   background: var(--sl-color-bg-nav);
   color: var(--sl-color-accent-high);
@@ -95,12 +106,17 @@ header.header {
   letter-spacing: .045em;
   border-bottom: 2px solid var(--sl-color-accent);
 }
-.sl-markdown-content td,
-.sl-markdown-content th {
-  border-bottom: 1px solid var(--sl-color-hairline);
+
+.sl-markdown-content tbody tr:nth-child(odd) td {
+  background: var(--sl-color-bg);
 }
-.sl-markdown-content tr:nth-child(even) td {
-  background: color-mix(in srgb, var(--sl-color-bg-sidebar) 58%, transparent);
+
+.sl-markdown-content tbody tr:nth-child(even) td {
+  background: var(--sl-color-bg-sidebar);
+}
+
+.sl-markdown-content td a {
+  color: var(--sl-color-text-accent);
 }
 
 .sl-markdown-content blockquote {
@@ -162,4 +178,15 @@ starlight-theme-select { display: none !important; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
+
+/* Dataterm: alternancia visible en las tablas. */
+html[data-cyber-theme='dataterm'] .sl-markdown-content table tbody tr:nth-child(odd) > td {
+  background-color: #f4f3ef !important;
+  color: #292d32 !important;
+}
+
+html[data-cyber-theme='dataterm'] .sl-markdown-content table tbody tr:nth-child(even) > td {
+  background-color: #e1e4df !important;
+  color: #292d32 !important;
 }
