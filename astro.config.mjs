@@ -50,10 +50,6 @@ export default defineConfig({
 					items: [{ autogenerate: { directory: 'Cibernetica' } }],
 				},
 				{
-					label: 'Descartes',
-					items: [{ autogenerate: { directory: 'Descartes' } }],
-				},
-				{
 					label: 'Netrunning',
 					items: [{ autogenerate: { directory: 'Netrunning' } }],
 				},
