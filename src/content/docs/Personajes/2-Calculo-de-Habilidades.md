@@ -5,10 +5,10 @@ created: 2023-11-22T19:25:58
 ---
 
 ![image1](../resources/5444b45baa9248c9a8a8c755795f8deb.webp)
-<span style='color:black'>En Critical Red, los personajes tiene que determinar sus habilidades iniciales de la siguiente manera:</span>
-- <span style='color:black'>Comienzas con nivel 2 en las siguientes habilidades: Atletismo, Concentración, Conversación, Cultura, Evasión, Experto local (tu hogar), Idioma (jerga callejera), Pelea, Percepción, Percepción humana, Persuasión, Primeros auxilios y Sigilo.</span>
+En Critical Red, los personajes tiene que determinar sus habilidades iniciales de la siguiente manera:
+- Comienzas con nivel 2 en las siguientes habilidades: Atletismo, Concentración, Conversación, Cultura, Evasión, Experto local (tu hogar), Idioma (jerga callejera), Pelea, Percepción, Percepción humana, Persuasión, Primeros auxilios y Sigilo.</span>
 - Comienzas con un Idioma a nivel 4, determinado por tu origen étnico (VER PÁG. 45).
-- Tienes 60 puntos para repartir en las habilidades que quieras, tanto en las sugeridas en su rol de personaje, como en las anteriores. También puedes gastar los puntos en las habilidades Interface y Medicina (ver [[/Cyberpunk Critical Red/Personajes/3 Habilidades|Habilidades]])
+- Tienes 60 puntos para repartir en las habilidades que quieras, tanto en las sugeridas en su rol de personaje, como en las anteriores. También puedes gastar los puntos en las habilidades Interface y Medicina (ver [Habilidades](/critical-red/personajes/3-habilidades/)) 
 Al repartir estos puntos debes cumplir dos reglas:
 - Ninguna habilidad puede ser **superior a 6**.
 - Las habilidades marcadas en la lista maestra de habilidades con (x2) tienen un coste de dos puntos de habilidad para aumentar su nivel en uno. Todas las demás habilidades aumentan en base a un nivel por punto.
