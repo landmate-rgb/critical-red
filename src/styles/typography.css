@@ -1,0 +1,37 @@
+:root {
+  --sl-font: 'Inter', sans-serif;
+  --sl-font-headings: 'Rajdhani', sans-serif;
+}
+
+body { font-family: var(--sl-font); }
+h1, h2 { font-family: 'Rajdhani', sans-serif; font-weight: 700; }
+h3 { font-family: 'Rajdhani', sans-serif; font-weight: 600; }
+h4, h5, h6 { font-family: 'Rajdhani', sans-serif; font-weight: 500; }
+h1, h2, h3 {
+  text-transform: uppercase;
+  letter-spacing: .055em;
+}
+h1 { color: var(--sl-color-accent); }
+nav, .sidebar-content, .sl-link-button, .card .title {
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 600;
+}
+.sl-markdown-content code,
+.sl-markdown-content pre,
+.expressive-code { font-family: 'JetBrains Mono', monospace; }
+.cyber-technical,
+.cyber-theme-select__label {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 500;
+}
+
+/* Identidad del sitio en la barra superior de Starlight. */
+header.header .site-title,
+header.header a.site-title,
+.site-title {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: .045em;
+  text-transform: uppercase;
+}
