@@ -1,0 +1,15 @@
+---
+import Default from '@astrojs/starlight/components/Head.astro';
+---
+<Default><slot /></Default>
+<script is:inline>
+  (() => {
+    const allowed = ['citinet', 'arasaka', 'dataterm'];
+    let theme = 'citinet';
+    try {
+      const saved = localStorage.getItem('critical-red-theme');
+      if (allowed.includes(saved)) theme = saved;
+    } catch { /* almacenamiento no disponible */ }
+    document.documentElement.dataset.cyberTheme = theme;
+  })();
+</script>

@@ -1,133 +1,165 @@
-/* =======================
-   NIGHTCITY.IO STYLE THEMES
-   =======================
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Orbitron:wght@500;600&family=Rajdhani:wght@400;500;600;700&display=swap');
+@import './themes.css';
+@import './typography.css';
 
-   3 paletas temáticas inspiradas en Cyberpunk 2070:
-   - citinet: Interfaz C-NET / Ciudadela (cian + amarillo)
-   - arasaka: Corporación Arasaka - Rojo/Escudo
-   - netwatch: NetWatch - Operaciones/Ojos rojos
-======================= */
-
-:root,
-[data-cyber-theme='citinet'],
-[data-theme='dark'],
-[data-theme='light'] {
-	--sl-font: 'JetBrains Mono', monospace;
-	--sl-font-headings: 'Chakra Petch', sans-serif;
-	--sl-color-bg: #07080c;
-	--sl-color-bg-nav: #0b0d14;
-	--sl-color-bg-sidebar: #090b10;
-	--sl-color-bg-inline-code: #141824;
-	--sl-color-accent-low: rgba(0, 240, 255, 0.25);
-	--sl-color-accent: #00f0ff;
-	--sl-color-accent-high: #fcee0a;
-	--sl-color-white: #e2e8f0;
-	--sl-color-gray-1: #cbd5e1;
-	--sl-color-gray-2: #94a3b8;
-	--sl-color-gray-3: #64748b;
-	--sl-color-gray-4: #334155;
-	--sl-color-gray-5: #1e293b;
-	--sl-color-gray-6: #0f172a;
+/* Componentes compartidos: el aspecto cambia mediante las variables del tema. */
+:root {
+  color-scheme: dark;
+  --cyber-grid: color-mix(in srgb, var(--sl-color-accent) 7%, transparent);
+  --cyber-panel: var(--sl-color-bg-sidebar);
+  --cyber-border: var(--sl-color-hairline);
+  --cyber-shadow: 0 0 1.1rem color-mix(in srgb, var(--sl-color-accent) 13%, transparent);
 }
 
-/* Tema ARASAKA RED */
-[data-cyber-theme='arasaka'] {
-	--sl-color-accent-low: rgba(255, 0, 60, 0.25);
-	--sl-color-accent: #ff003c;
-	--sl-color-accent-high: #ff8fa3;
-}
+html[data-cyber-theme='dataterm'] { color-scheme: light; }
+html[data-cyber-theme='citinet'],
+html[data-cyber-theme='arasaka'] { color-scheme: dark; }
 
-/* Tema NETWATCH OPS */
-[data-cyber-theme='netwatch'] {
-	--sl-color-accent-low: rgba(0, 255, 102, 0.25);
-	--sl-color-accent: #00ff66;
-	--sl-color-accent-high: #a3ffcb;
-}
-
-/* =======================
-   HOME PAGE BACKGROUND
-   ======================= */
-
-/* Fondo de imagen para la página principal - rojos/negros/blancos */
 body {
-	background-image: url('/fondo-V-red_02.jpg') !important;
-	background-size: cover !important;
-	background-position: center !important;
-	background-repeat: no-repeat !important;
-	background-attachment: fixed !important;
-	background-color: #0a0a0a !important;
+  background-color: var(--sl-color-bg);
+  background-image:
+    linear-gradient(var(--cyber-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--cyber-grid) 1px, transparent 1px);
+  background-size: 36px 36px;
+  background-attachment: fixed;
 }
 
-/* Fondo con cuadrícula táctica - solo cuando NO es la homepage */
-html:not(.home) body {
-	background-image:
-		linear-gradient(to right, rgba(255, 0, 0, 0.04) 1px, transparent 1px),
-		linear-gradient(to bottom, rgba(255, 0, 0, 0.04) 1px, transparent 1px);
-	background-size: 32px 32px;
+/* La portada conserva la imagen original, optimizada a WebP. */
+body:has(.hero) {
+  background-image: linear-gradient(90deg, color-mix(in srgb, var(--sl-color-bg) 80%, transparent), color-mix(in srgb, var(--sl-color-bg) 42%, transparent)), url('/fondo-V-red_02.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
-.h1, h2, h3 {
-	text-transform: uppercase;
-	letter-spacing: 0.08em;
-}
-h1 {
-	color: var(--sl-color-accent) !important;
-	text-shadow: 0 0 12px var(--sl-color-accent-low);
-}
-.sl-link-button {
-	border-radius: 0 !important;
-	text-transform: uppercase;
-	letter-spacing: 0.1em;
-	border: 1px solid var(--sl-color-accent) !important;
-	box-shadow: 0 0 10px var(--sl-color-accent-low);
-	transition: all 0.2s ease;
-}
-.sl-link-button:hover {
-	background-color: var(--sl-color-accent) !important;
-	color: #07080c !important;
-}
-.card {
-	background-color: rgba(10, 10, 10, 0.85) !important;
-	border: 1px solid var(--sl-color-accent-low) !important;
-	border-left: 4px solid var(--sl-color-accent) !important;
-	border-radius: 0 !important;
-	transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
-}
-.card:hover {
-	border-color: var(--sl-color-accent) !important;
-	box-shadow: 0 0 15px var(--sl-color-accent-low);
-	transform: translateY(-2px);
-}
-.card .title {
-	color: #ffffff !important;
-	font-family: var(--sl-font-headings);
-	text-transform: uppercase;
-	letter-spacing: 0.06em;
-}
-table {
-	border-collapse: collapse;
-	width: 100%;
-	border: 1px solid var(--sl-color-accent-low);
-}
-th {
-	background-color: var(--sl-color-accent-low) !important;
-	color: #fcee0a !important;
-	font-family: var(--sl-font-headings);
-	text-transform: uppercase;
-	border-bottom: 2px solid var(--sl-color-accent) !important;
-}
-td {
-	border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
-}
-blockquote {
-	border-left: 3px solid #fcee0a !important;
-	background-color: rgba(252, 238, 10, 0.05);
-	padding: 0.75rem 1rem;
-	font-style: normal;
-}
+
 header.header {
-	border-bottom: 1px solid var(--sl-color-accent-low);
+  border-bottom: 1px solid var(--sl-color-hairline);
+  background: color-mix(in srgb, var(--sl-color-bg-nav) 94%, transparent);
+  backdrop-filter: blur(14px);
 }
-site-search button {
-	border-radius: 0 !important;
-	border: 1px solid var(--sl-color-accent-low) !important;
+
+.sl-link-button {
+  border-radius: 2px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border: 1px solid var(--sl-color-accent);
+  box-shadow: var(--cyber-shadow);
+  transition: background-color .18s ease, color .18s ease, transform .18s ease;
+}
+.sl-link-button:hover { transform: translateY(-1px); }
+
+/* Tarjetas de categorías: Starlight las renderiza como .sl-link-card (LinkCard).
+   No usar .card: esa clase no corresponde al componente de la portada. */
+.sl-link-card {
+  background: var(--sl-color-bg-sidebar) !important;
+  color: var(--sl-color-text) !important;
+  border: 1.5px solid color-mix(in srgb, var(--sl-color-accent) 58%, var(--sl-color-hairline)) !important;
+  border-inline-start: 4px solid var(--sl-color-accent) !important;
+  border-radius: 2px;
+  transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease, background-color .18s ease;
+}
+.sl-link-card:hover,
+.sl-link-card:focus,
+.sl-link-card:focus-visible,
+.sl-link-card:active {
+  background: var(--sl-color-bg-sidebar) !important;
+  color: var(--sl-color-text) !important;
+  border-color: var(--sl-color-accent) !important;
+  box-shadow: var(--cyber-shadow);
+}
+.sl-link-card .title,
+.sl-link-card h2,
+.sl-link-card h3 {
+  color: var(--sl-color-text) !important;
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
+}
+.sl-link-card .description,
+.sl-link-card p {
+  color: var(--sl-color-gray-2) !important;
+}
+
+.sl-markdown-content table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--sl-color-hairline);
+}
+.sl-markdown-content th {
+  background: var(--sl-color-bg-nav);
+  color: var(--sl-color-accent-high);
+  font-family: var(--sl-font-headings);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .045em;
+  border-bottom: 2px solid var(--sl-color-accent);
+}
+.sl-markdown-content td,
+.sl-markdown-content th {
+  border-bottom: 1px solid var(--sl-color-hairline);
+}
+.sl-markdown-content tr:nth-child(even) td {
+  background: color-mix(in srgb, var(--sl-color-bg-sidebar) 58%, transparent);
+}
+
+.sl-markdown-content blockquote {
+  border-inline-start: 3px solid var(--sl-color-accent-high);
+  background: color-mix(in srgb, var(--sl-color-accent-high) 6%, var(--sl-color-bg-sidebar));
+  padding: .8rem 1rem;
+  font-style: normal;
+}
+
+.sl-markdown-content :not(pre) > code {
+  background: var(--sl-color-bg-inline-code);
+  border: 1px solid var(--sl-color-hairline);
+}
+.sl-markdown-content pre {
+  border: 1px solid var(--sl-color-hairline);
+  box-shadow: inset 3px 0 0 var(--sl-color-accent);
+}
+
+site-search button,
+site-search [data-open-modal] {
+  border-radius: 2px;
+  border: 1px solid var(--sl-color-hairline);
+}
+
+/* El selector nativo claro/oscuro de Starlight se sustituye por el selector Cyber. */
+starlight-theme-select { display: none !important; }
+.cyber-theme-select {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  margin-inline-start: .65rem;
+  color: var(--sl-color-text);
+  font: 600 .78rem var(--sl-font);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.cyber-theme-select__label { color: var(--sl-color-gray-2); }
+.cyber-theme-select select {
+  max-width: 9.5rem;
+  min-height: 2.25rem;
+  padding: .35rem 1.8rem .35rem .65rem;
+  color: var(--sl-color-text);
+  background: var(--sl-color-bg-sidebar);
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 2px;
+  font: inherit;
+  cursor: pointer;
+}
+.cyber-theme-select select:focus-visible {
+  outline: 2px solid var(--sl-color-accent);
+  outline-offset: 2px;
+}
+
+@media (max-width: 50rem) {
+  .cyber-theme-select { gap: .3rem; margin-inline-start: .25rem; }
+  .cyber-theme-select__label { display: none; }
+  .cyber-theme-select select { max-width: 7.6rem; font-size: .72rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }

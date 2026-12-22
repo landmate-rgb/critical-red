@@ -12,6 +12,10 @@ export default defineConfig({
 			title: 'Cyberpunk Critical Red',
 			description: 'Compendio de reglas del mod Cyberpunk Critical Red.',
 			customCss: ['./src/styles/custom.css'],
+			components: {
+				Head: './src/components/Head.astro',
+				ThemeSelect: './src/components/ThemeSelect.astro',
+			},
 			defaultLocale: 'root',
 			locales: {
 				root: {

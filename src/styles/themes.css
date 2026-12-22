@@ -1,0 +1,63 @@
+/* CITINET — terminal corporativa: cian y amarillo. */
+:root,
+html[data-cyber-theme='citinet'] {
+  --sl-color-bg: #080d12;
+  --sl-color-bg-nav: #0d151c;
+  --sl-color-bg-sidebar: #111c24;
+  --sl-color-bg-inline-code: #17232c;
+  --sl-color-text: #d5e4e8;
+  --sl-color-text-accent: #00e5ff;
+  --sl-color-accent-low: #123b45;
+  --sl-color-accent: #00cfe8;
+  --sl-color-accent-high: #f5d328;
+  --sl-color-white: #f1f7f8;
+  --sl-color-gray-1: #d5e4e8;
+  --sl-color-gray-2: #a7bbc2;
+  --sl-color-gray-3: #78909a;
+  --sl-color-gray-4: #49616b;
+  --sl-color-gray-5: #293d47;
+  --sl-color-gray-6: #172831;
+  --sl-color-hairline: #24404b;
+}
+
+/* ARASAKA / RED — rojo corporativo sobre negro. */
+html[data-cyber-theme='arasaka'] {
+  --sl-color-bg: #100b0d;
+  --sl-color-bg-nav: #190f12;
+  --sl-color-bg-sidebar: #211216;
+  --sl-color-bg-inline-code: #2a171c;
+  --sl-color-text: #e8dadb;
+  --sl-color-text-accent: #b83a46;
+  --sl-color-accent-low: #351016;
+  --sl-color-accent: #a81725;
+  --sl-color-accent-high: #c85a64;
+  --sl-color-white: #fff3f3;
+  --sl-color-gray-1: #e8dadb;
+  --sl-color-gray-2: #c4aeb1;
+  --sl-color-gray-3: #987e83;
+  --sl-color-gray-4: #654b51;
+  --sl-color-gray-5: #402b31;
+  --sl-color-gray-6: #291a1f;
+  --sl-color-hairline: #51232a;
+}
+
+/* DATATERM — lectura prolongada, fondo claro y acentos técnicos. */
+html[data-cyber-theme='dataterm'] {
+  --sl-color-bg: #f4f3ef;
+  --sl-color-bg-nav: #e9e8e3;
+  --sl-color-bg-sidebar: #ffffff;
+  --sl-color-bg-inline-code: #e8e9e6;
+  --sl-color-text: #292d32;
+  --sl-color-text-accent: #086d7b;
+  --sl-color-accent-low: #d3e6e8;
+  --sl-color-accent: #087f91;
+  --sl-color-accent-high: #a52b32;
+  --sl-color-white: #171a1d;
+  --sl-color-gray-1: #292d32;
+  --sl-color-gray-2: #50575d;
+  --sl-color-gray-3: #70777c;
+  --sl-color-gray-4: #9ba0a2;
+  --sl-color-gray-5: #c4c7c5;
+  --sl-color-gray-6: #e2e3df;
+  --sl-color-hairline: #d1d3cf;
+}
