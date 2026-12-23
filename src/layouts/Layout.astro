@@ -9,7 +9,6 @@ import { openGraph } from 'astro:seo';
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="description" content="Compendio de reglas del mod Cyberpunk Critical Red" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
         {openGraph()}
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -18,8 +17,15 @@ import { openGraph } from 'astro:seo';
 			rel="stylesheet"
 		/>
 		<link rel="stylesheet" href="/styles/custom.css" />
-		<link rel="icon" type="image/png" href={`${import.meta.env.BASE_URL}favicon.png`} sizes="512x512" />
-		<link rel="icon" href={`${import.meta.env.BASE_URL}favicon.ico`} sizes="any" />
+		<link
+			rel="icon"
+			type="image/png"
+			href={`${import.meta.env.BASE_URL}favicon.png`}
+		/>
+		<link
+			rel="icon"
+			href={`${import.meta.env.BASE_URL}favicon.ico`}
+		/>
 	</head>
 	<body class="home">
 		<div class="page">
