@@ -1,0 +1,23 @@
+---
+title: Infobro
+updated: 2024-12-23T13:30:27
+created: 2024-07-02T23:10:24
+sidebar:
+  order: 32.0
+---
+
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![image1](../resources/457a56d52f364ded9f3898da9af64124.webp)
+
+</figure>
+Los corredores de información (o Info Bro) son uno de los comerciantes de las calles más misteriosos y reputados. Su trabajo es saber cosas. Cosas importantes y no tanto. Cosas actualizadas (el futuro es rápido y lo que sabías ayer puede no tener valor hoy). El negocio requiere de muchos contactos e informadores de alto y medio nivel (nadie paga mucho por saber qué les pasa a los don nadie de barrio) y de una red estructurada de recogida, análisis y búsqueda de info. Que te cuelen un fake puede acabar con tu reputación o incluso algo peor dependiendo de a quién afecte. Los mejores InfoBro se especializan en un tema o región: industria de seguridad, tecnología de vanguardia, política, corporaciones, etc. Los Corredores de información son más parecidos a un Periodista o a un Espía que a un Traficante de drogas.
+
+No obstante, la mayoría de los InfoBro no alcanzan ese nivel, y trabajan para la transmisión segura de información, usando correos nmemónicos, ordenadores implantados, injertos de memoria húmeda y chips de mensajería. Y son muy demandados porque es la forma más segura de mover la información en un mundo repleto de IAs y netrunners en busca de datos en la Red. Los infobros muchas veces son casi esclavos de sus patrones, con “seguros” como bombas corticales, familiares como rehenes o métodos más retorcidos.
+
+## Habilidades
+Burocracia, Armas cortas, Criptografía, Conocimiento de la calle, Buscar en bibliotecas, Negocios, Sobornar
+
+## Talentos / Ventajas
+Contactos, Calculadora mental
+
