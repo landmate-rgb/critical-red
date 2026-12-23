@@ -48,11 +48,11 @@ export default defineConfig({
 				},
 				{
 					label: 'Biotecnologia',
-					items: [{ autogenerate: { directory: 'Biotecnologia' } }],
+					items: [{ autogenerate: { directory: 'biotecnologia' } }],
 				},
 				{
 					label: 'Cibernetica',
-					items: [{ autogenerate: { directory: 'Cibernetica' } }],
+					items: [{ autogenerate: { directory: 'cibernetica' } }],
 				},
 				{
 					label: 'Netrunning',
