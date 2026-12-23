@@ -4,14 +4,15 @@ description: Compendio de reglas del mod Cyberpunk Critical Red.
 template: splash
 bodyClass: home
 hero:
-  tagline: Compendio de reglas del mod Cyberpunk Critical Red del [Rincón del Landmate](https://landmate.wordpress.com/).
+  tagline: 'Compendio de reglas del mod Cyberpunk Critical Red del <a href="https://landmate.wordpress.com/">Rincón del Landmate</a>.'
   actions:
     - text: Ver el compendio
-      link: /inicio/enlaces/
+      link: ./inicio/enlaces/
       icon: right-arrow
     - text: Reglas básicas
-      link: /reglas/asaltos-de-combate/
+      link: ./reglas/asaltos-de-combate/
       variant: minimal
+  
 ---
 
 import { LinkCard, CardGrid } from '@astrojs/starlight/components';
@@ -19,11 +20,11 @@ import { LinkCard, CardGrid } from '@astrojs/starlight/components';
 ## Secciones principales
 
 <CardGrid>
-	<LinkCard title="Inicio" href="/inicio/enlaces/" description="Qué es el mod y enlaces útiles." />
-	<LinkCard title="Reglas" href="/reglas/asaltos-de-combate/" description="Reglas básicas, combate y mecánicas." />
-	<LinkCard title="Personajes" href="/personajes/1-cálculo-de-características/" description="Cálculo de características, habilidades, ventajas y talentos." />
-	<LinkCard title="Equipo" href="/equipo/armas-pem-y-microondas/" description="Armas, drones, clonación y equipo." />
-	<LinkCard title="Roles" href="/roles/abogado/" description="Roles, profesiones y facciones." />
-	<LinkCard title="Cibernetica" href="/cibernetica/bioroides/" description="Bioroides y ciberredes." />
-	<LinkCard title="Netrunning" href="/netrunning/red/" description="Red y netrunning." />
+	<LinkCard title="Inicio" href="./inicio/enlaces/" description="Qué es el mod y enlaces útiles." />
+	<LinkCard title="Reglas" href="./reglas/asaltos-de-combate/" description="Reglas básicas, combate y mecánicas." />
+	<LinkCard title="Personajes" href="./personajes/1-cálculo-de-características/" description="Cálculo de características, habilidades, ventajas y talentos." />
+	<LinkCard title="Equipo" href="./equipo/armas-pem-y-microondas/" description="Armas, drones, clonación y equipo." />
+	<LinkCard title="Roles" href="./roles/abogado/" description="Roles, profesiones y facciones." />
+	<LinkCard title="Cibernetica" href="./cibernetica/bioroides/" description="Bioroides y ciberredes." />
+	<LinkCard title="Netrunning" href="./netrunning/red/" description="Red y netrunning." />
 </CardGrid>
