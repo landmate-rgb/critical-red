@@ -2,6 +2,8 @@
 title: Que es Cyberpunk Critical Red
 updated: 2024-07-31T20:19:26
 created: 2023-11-22T19:23:00
+sidebar:
+  order: 1
 ---
 
 Un mod de reglas de Cyberpunk Red, la última edición del juego de R. Talsorian, y que modifica la creación de personajes y la resolución de acciones.
