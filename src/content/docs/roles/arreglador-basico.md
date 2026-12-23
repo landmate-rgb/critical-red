@@ -21,4 +21,4 @@ Abrir cerraduras, Armas cortas, Comerciar, Conocimiento de la calle, Falsificaci
 ## Talentos / Ventajas
 Contactos, Calculadora mental
 
-Los arregladores constituyen un rol de personaje complicado de encajar, ya que su papel es de proporcionar trabajos a los *edgerunners,* por lo que implicarse en misiones directamente no tiene sentido. Lo mejor es interpretarlos como buscavidas, intermediarios menores, sin llegar al nivel de Rouge Amendaries y otros Arregladores legendarios.
+>Los arregladores constituyen un rol de personaje complicado de encajar, ya que su papel es de proporcionar trabajos a los *edgerunners,* por lo que implicarse en misiones directamente no tiene sentido. Lo mejor es interpretarlos como buscavidas, intermediarios menores, sin llegar al nivel de Rouge Amendaries y otros Arregladores legendarios.

@@ -22,17 +22,3 @@ Conocimiento de la calle, Negocios, Arreglo personal, Vestuario y estilo, y 3 ha
 
 ## Talentos / Ventajas
 Renombre, Oído musical / Artístico
-
-*Desde \< <https://cyberpunk.fandom.com/es/wiki/Danza_cerebral>\>*
-
----
-## Habilidades sugeridas
-Artes interpretativas o visuales, Artesanía (especificar), Cultura general (especificar), Idioma (especificar), Observación, Negocios
-
-Composición,
-Vestuario y estilo
-
-• Conocimiento de la calle o Vida social
-• Interpretar (seas el tipo de artista que seas, debes interpretar un papel)
-• Persuasión y labia
-• 3 habilidades a elección normalmente para representar el tipo de arte que producen. Baile, Composición, Fotografía y filmación, Pintar y Dibujar son las más habituales
