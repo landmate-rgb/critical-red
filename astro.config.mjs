@@ -28,35 +28,43 @@ export default defineConfig({
 			sidebar: [
 				{
 					label: 'Inicio',
-					items: [{ autogenerate: { directory: 'Inicio' } }],
+					collapsed: true,
+					items: [{ autogenerate: { directory: 'inicio' } }],
 				},
 				{
 					label: 'Reglas',
-					items: [{ autogenerate: { directory: 'Reglas' } }],
+					collapsed: true,
+					items: [{ autogenerate: { directory: 'reglas' } }],
 				},
 				{
 					label: 'Personajes',
-					items: [{ autogenerate: { directory: 'Personajes' } }],
+					collapsed: true,
+					items: [{ autogenerate: { directory: 'personajes' } }],
 				},
 				{
 					label: 'Equipo',
-					items: [{ autogenerate: { directory: 'Equipo' } }],
+					collapsed: true,
+					items: [{ autogenerate: { directory: 'equipo' } }],
 				},
 				{
 					label: 'Roles',
-					items: [{ autogenerate: { directory: 'Roles' } }],
+					collapsed: true,
+					items: [{ autogenerate: { directory: 'roles' } }],
 				},
 				{
 					label: 'Biotecnologia',
+					collapsed: true,
 					items: [{ autogenerate: { directory: 'biotecnologia' } }],
 				},
 				{
 					label: 'Cibernetica',
+					collapsed: true,
 					items: [{ autogenerate: { directory: 'cibernetica' } }],
 				},
 				{
 					label: 'Netrunning',
-					items: [{ autogenerate: { directory: 'Netrunning' } }],
+					collapsed: true,
+					items: [{ autogenerate: { directory: 'netrunning' } }],
 				},
 			],
 		}),
