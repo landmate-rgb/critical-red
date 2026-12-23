@@ -35,4 +35,3 @@ Seduction
 Streetwise
 Wardrobe/Style
 Select (Brawling or Melee)
-

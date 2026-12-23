@@ -20,4 +20,3 @@ Burocracia, Armas cortas, Criptografía, Conocimiento de la calle, Buscar en bib
 
 ## Talentos / Ventajas
 Contactos, Calculadora mental
-

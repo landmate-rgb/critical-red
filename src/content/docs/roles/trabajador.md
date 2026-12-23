@@ -19,4 +19,3 @@ su extorsión. Al final, llegó el día que pudiste decir “¡basta ya!”. Ya 
 Literalmente, cualquier trabajo de oficina. Lo que pasa con estas megacorporaciones es que puedes trabajar para ellas en casi cualquier capacidad, ya sea marketing, servicio al cliente, informático, ventas, contabilidad, actuario, entrada de datos, auditoría, gestión de inversiones, etc., etc. Y probablemente también bastantes trabajos de cuello azul. Tu personaje podría haber trabajado en un almacén, en una fábrica, en el mantenimiento de edificios, vehículos o aviones, en servicios de limpieza, en el conductor de reparto, etc., etc.
 
 *Desde \<<https://www.reddit.com/r/cyberpunk2020/comments/17t8pgb/jobs_for_arasaka/>\>*
-

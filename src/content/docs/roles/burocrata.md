@@ -7,8 +7,6 @@ sidebar:
 ---
 
 Burócrata
-sábado, 28 de diciembre de 2024
-0:17
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
 ![image1](../resources/4f5e60f77a624d26ac2011152e17ca96.webp)
@@ -31,4 +29,3 @@ Social
 *Desde \<<https://www.wyldeside.com/rpgs/cp2020/role-full-list.html#GovernmentOfficial>\>*
 
 *Desde \<<https://dark-skies.fandom.com/wiki/Roles_(Dark_Skies)#Politicians>\>*
-

@@ -22,4 +22,3 @@ Una habilidad de pilotar /conducción a elegir, Armas cortas, Conocimiento de la
 
 ## Talentos / Ventajas
 Renombre, Sentido de la dirección
-

@@ -25,4 +25,3 @@ Actuar, Arreglo personal, Conducir vehículo terrestre, Conocimiento de la calle
 
 ## Talentos /Ventajas
 Belleza, Contactos
-

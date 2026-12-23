@@ -7,8 +7,6 @@ sidebar:
 ---
 
 Abogado
-jueves, 26 de diciembre de 2024
-0:21
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
 ![image1](../resources/78fd29bdaae84197ac9d0e994fb578e2.webp)
@@ -42,4 +40,3 @@ Social
 Human Perception
 Composition
 History
-

@@ -26,4 +26,3 @@ Actuar, Arreglo personal, Baile, Conocimiento de la calle, Idioma, Pelea o Armas
 Belleza, Contactos
 
 ---
-

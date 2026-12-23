@@ -7,8 +7,6 @@ sidebar:
 ---
 
 Camello
-sábado, 28 de diciembre de 2024
-0:09
 
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 

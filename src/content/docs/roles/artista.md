@@ -36,4 +36,3 @@ Vestuario y estilo
 • Interpretar (seas el tipo de artista que seas, debes interpretar un papel)
 • Persuasión y labia
 • 3 habilidades a elección normalmente para representar el tipo de arte que producen. Baile, Composición, Fotografía y filmación, Pintar y Dibujar son las más habituales
-
