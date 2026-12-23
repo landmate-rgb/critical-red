@@ -22,6 +22,7 @@ Este mod recoge reglas y material de varias fuentes:
 - Infinity RPG
 - Interface Zero 3.0
 - Transhuman Space
+- SubRedit de Cyberpunk RED
 
-*Desde \<<https://d.docs.live.net/c5d817950478e444/Documentos/RPG/Cyberpunk%20Critical%20Red.odt>\>*
+
 ![image1](../resources/52f562bd0a524bf9bf4efea1d039cb2e.webp)
