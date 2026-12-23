@@ -10,6 +10,7 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: 'Cyberpunk Critical Red',
+			favicon: '/favicon.ico',
 			description: 'Compendio de reglas del mod Cyberpunk Critical Red.',
 			customCss: ['./src/styles/custom.css'],
 			components: {
@@ -44,6 +45,10 @@ export default defineConfig({
 				{
 					label: 'Roles',
 					items: [{ autogenerate: { directory: 'Roles' } }],
+				},
+				{
+					label: 'Biotecnologia',
+					items: [{ autogenerate: { directory: 'Biotecnologia' } }],
 				},
 				{
 					label: 'Cibernetica',
