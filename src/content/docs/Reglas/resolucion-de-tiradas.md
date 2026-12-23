@@ -20,9 +20,7 @@ Para resolver cualquier acción, el jugador debe lanzar **tres dados de diez car
 
 El resultado final de la acción se calcula mediante la siguiente fórmula:
 
-\[
-\text{TOTAL} = \text{Atributo} + \text{Habilidad} + \text{Dado Medio (3d10)}
-\]
+> **TOTAL = Atributo + Habilidad + Dado Medio (3d10)**
 
 Para que la acción tenga éxito, el **TOTAL** debe ser **igual o superior** al **Valor de Dificultad (DV)** asignado por el Director de Juego.
 
@@ -75,7 +73,7 @@ El Fuego de Supresión en *Cyberpunk RED* obliga a todos los enemigos en un áre
 - **La tirada de Concentración:** los defensores tiran su Concentración de forma estándar usando **3d10 (Dado Medio)** para intentar superar el DV.
 - **Uso de Suerte:** un defensor puede gastar **1 Punto de Suerte** para usar su **Dado Mayor** en esta tirada de salvación y evitar quedar suprimido bajo el fuego enemigo.
 
-![Cyberpunk Edgerunners](https://landmate.wordpress.com/wp-content/uploads/2026/10/edgerunners-update.webp)
+![Cyberpunk Edgerunners](../resources/edgerunners-update.webp)
 
 ## Ventaja única: Maestría Suprema
 
