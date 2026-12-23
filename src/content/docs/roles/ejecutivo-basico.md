@@ -5,6 +5,11 @@ created: 2024-12-21T10:20:02
 sidebar:
   order: 22.0
 ---
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![image1](../resources/d868dd8a5c684474bb382079b0d707e8.webp)
+
+</figure>
 
 En los viejos tiempos te hubieran llamado yuppie. Un joven con su Máster en Administración de Empresas, bregando por subir en el escalafón de su Corporación. Es verdad que has vendido tu alma a la compañía pero reconócelo: las Corporaciones gobiernan el mundo. Compran mercados, negocios, ejércitos
 y gobiernos. Lo que quieras, y sabes que quien controle las corporaciones controlará el mundo.
@@ -22,8 +27,4 @@ Armas cortas, Arreglo personal, Burocracia, Contabilidad, Deducción, Lectura de
 
 ## Habilidades
 Membresía (Corporación), Memoria eidética
-<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
-![image1](../resources/d868dd8a5c684474bb382079b0d707e8.webp)
-
-</figure>

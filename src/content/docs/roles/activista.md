@@ -6,14 +6,11 @@ sidebar:
   order: 3.0
 ---
 
-Activista
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
 ![image1](../resources/1e25b40824934a7da4b7cb906d24698b.webp)
 
 </figure>
-sábado, 20 de julio de 2024
-20:45
 
 Allá donde hay injusticias en acción, pueblos oprimidos que defender o intereses personales, hay activistas. Tienes una causa y luchas por ella. Puede ser política o social, tener carácter internacional, nacional o local, pero sea cual sea esa causa, es tu motivación principal. Quizás ni siquiera sea la verdad, mientras para ti sea la Verdad.
 

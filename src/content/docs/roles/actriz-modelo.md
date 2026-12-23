@@ -11,6 +11,7 @@ sidebar:
 ![image1](../resources/7d49f316407c43d88fe0f142d3c273b0.webp)
 
 </figure>
+
 Un actor o actriz no es siempre la gran estrella de Hollywood a la que todos estamos acostumbrados; de hecho, raramente lo es. Lo más común es que trabajes de forma esporádica, cogiendo lo que salga, ya sea un anuncio de televisión, una pequeña obra de teatro o un trabajo como secundario en alguna película de serie B.
 
 Los que se dedican a este mundillo suelen ser muy versátiles, ya que están acostumbrados a no echar raíces en ninguna parte y a viajar cuando el trabajo
