@@ -26,6 +26,3 @@ Conducir vehículo terrestre, otra habilidad de pilotar, Armas cortas, Conocimie
 
 ## Talentos / Ventajas
 Contactos, Zen del vehículo
-
-*Desde \<<https://www.xenoglassrpg.com/universe/wheelman/>\>*
-*Desde \<<https://www.drivethrurpg.com/es/product/478210/cyberpunk-classes-for-5e-driver>\>*

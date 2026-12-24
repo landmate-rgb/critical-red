@@ -24,6 +24,9 @@ Un cyberprep puede adquirir cualquier modificación cibernética (no suelen tene
 Arreglo personal, Conducir vehículo terrestre, Conocimiento de la calle, Idioma, Resistir torturas/drogas, Vestuario y estilo, una habilidad a escoger para representar un interés o hobby
 
 ## Talentos /Ventajas
+
 Belleza, Riqueza
+
 ---
-La palabra procede de la unión del prefijo "ciber-," y "preppy," un estilo de vestimenta y conducta propio de adolescentes y jóvenes adultos de clase acomodada. En castellano se podría traducir como "ciberpijos"
+
+> La palabra procede de la unión del prefijo "ciber-," y "preppy," un estilo de vestimenta y conducta propio de adolescentes y jóvenes adultos de clase acomodada. En castellano se podría traducir como "ciberpijos"

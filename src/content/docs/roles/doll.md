@@ -11,6 +11,7 @@ sidebar:
 ![image1](../resources/d6db8976bec64b5cbc02ec30f35770e9.webp)
 
 </figure>
+
 Esclavas de los deseos de otros, las muñecas, dolls, o marionetas asumen la personalidad que los clientes desean. La inmensa mayoría trabajan para un salón, que además de proporcionar un lugar seguro, se encargan de gestionar las personalidades. El comportamiento de la muñeca se cambia durante la sesión o poco antes de empezar, para adaptarse a los deseos más profundos de sus clientes, y una vez completada la sesión, sus mentes se borran. Durante las sesiones, la personalidad original cae en un estado similar al sueño REM, durante el cual sólo reciben leves estímulos de la actividad de sus cuerpos.
 
 Las muñecas son un servicio caro; satisfacen la necesidad de los clientes de necesitar a alguien y querer estar solos al mismo tiempo. Si tienes el dinero, la el salón puede crear un ser humano para cumplir tus deseos, sin importar cuáles sean. Cada muñeca se borra e imprime muchas veces para muchos propósitos diferentes en el transcurso de su contrato de servicio.
@@ -27,5 +28,5 @@ Actuar, Arreglo personal, Conducir vehículo terrestre, Conocimiento de la calle
 ## Talentos /Ventajas
 Belleza, Contactos
 
-*Desde \<<https://cyberpunk.fandom.com/wiki/Doll?so=search>\>*
-*Desde \<<https://williamgibson.fandom.com/wiki/Meat_puppet>\>*
+---
+>_«Alquilar la mercancía, eso es todo. Tú no estás ahí dentro cuando ocurre. La casa tiene software para cualquier cosa por la que un cliente quiera pagar...») - Neuromante, William Gibson_ 

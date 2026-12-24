@@ -6,8 +6,6 @@ sidebar:
   order: 13.0
 ---
 
-Camello
-
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
 ![image1](../resources/b5b43b882a0c4b2186498241d6bcca11.webp)

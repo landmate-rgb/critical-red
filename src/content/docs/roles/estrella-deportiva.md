@@ -11,6 +11,7 @@ sidebar:
 ![image1](../resources/90400dbcc33e490983abb59cf8c2d668.webp)
 
 </figure>
+
 Los acontecimientos deportivos son tradiciones consagradas en las que compiten ciudades, países o incluso planetas enteros. Las mayores estrellas deportivas son leyendas, héroes entre los suyos, titanes. Poseen una influencia y poderío que pocos líderes políticos pueden igualar, derivados de su capacidad para realizar increíbles proezas atléticas. Con los avances de la ingeniería genética y la cibernética, los atletas profesionales ostentan un físico y unas capacidades que las personas corrientes solo pueden imaginar.
 
 Una estrella deportiva podría ser una nueva promesa del Cyberboxeo o de Roller derby. Los campeones de estas brutales competiciones y estos duelos profesionales pueden ascender desde sus humildes raíces hasta rozar la fama imperecedera. Una estrella deportiva puede llevar los colores de una nación y convertirse en su imagen, pero también es posible que no tenga más motivación que experimentar el siguiente chute de adrenalina o alcanzar la gloria personal.

@@ -11,27 +11,26 @@ sidebar:
 ![image1](../resources/18d7a6734fcf414e926077a6bf97a7c0.webp)
 
 </figure>
-La femme fatale es uno de los arquetipos más comunes del género noir. Una mujer irresistiblemente atractiva pero peligrosamente engañosa que pone al héroe en peligro.
 
-Es una seductora seductora cuyo egoísmo y codicia la llevan a traicionar a alguien cercano a ella, generalmente un esposo o amante. Su sexualidad desenfrenada es a menudo sólo lo exterior.
-Expresión de un corazón sin ataduras morales, una mujer depravada y lo suficientemente desesperada como para destruir la vida de otro, incluso de alguien leal y devoto a ella. A menudo, ella es codiciosa.
-Psicológicamente, la femme fatale es sin duda un ejemplo de personalidad sociópata o narcisista. Rara vez es pasiva o el peón de ningún hombre, aunque a veces puede ser inicialmente víctima de un marido abusivo. Sin embargo, incluso esta situación se convierte en su beneficio, utilizada para atraer y tentar a su presa con la oportunidad de una acción heroica y la promesa de relaciones íntimas.
+> _«En Night City, el amor es una mercancía, la confianza una debilidad y la traición solo otra forma de hacer negocios»._
 
-La sexualidad es el atributo principal de la femme fatale; Para ella, el sexo no es solo una herramienta, sino un arma. En el mundo estándar dominado por los hombres de la ficción y el cine negro, donde las mujeres son
-Poco más que ciudadanos de segunda clase, el sexo es a menudo la única ventaja que posee una mujer. La femme fatale casi siempre tiene una poderosa sensualidad y la mayoría de las veces es "más caliente que el asfalto de Georgia". Por lo general, la femme fatale no persigue agresivamente a sus víctimas, sino que se mantiene distante e intrigante, a veces incluso tímida ante sus avances.
-Si bien siempre es sexualmente deseable, no siempre está sexualmente disponible. Ella puede retener la consumación hasta que su voluntad se cumpla. El héroe se convierte en la mosca mientras la araña la teje
-telaraña de tentación y muerte.
+La _femme fatale_, o mujer fatal, es uno de los arquetipos más peligrosos del género negro. Seductora, enigmática y despiadada, es una mujer capaz de arrastrar a cualquiera hacia la ruina con una sonrisa y una promesa que jamás tuvo intención de cumplir.
 
-Las habilidades sociales de la femme fatale, incluyendo la apariencia y el encanto carismático, son de primordial importancia y suelen ser sus principales atributos. A menudo es hermosa, pero no tiene por qué serlo: una mujer poco atractiva en ciertas circunstancias puede parecer una figura lamentable para atraer a los posibles héroes a la desgracia.
+Su belleza puede abrirle puertas, pero su verdadera arma es la manipulación. Sabe reconocer las debilidades ajenas y explotarlas sin remordimientos. La codicia, la ambición, la venganza o el simple instinto de supervivencia pueden llevarla a traicionar incluso a quienes le profesan una lealtad incondicional. Para ella, los sentimientos son una moneda de cambio y las personas, recursos que pueden utilizarse y desecharse cuando dejan de resultar útiles.
 
-Dado el habitual trabajo cooperativo en equipo de los juegos de rol, el personaje de la jugadora femme-fatale será un desafío tanto para el jugador como para el DJ. Ya que es poco probable que un protagonista así la atraiga propio grupo para la destrucción, la mujer fatal PJ probablemente utilizaría sus artimañas contra los oponentes de los aventureros. Es necesaria una comprensión completa de las tiradas de reacción para manejar estas interacciones. GURPS Social Engineering es una guía casi esencial para interacciones sociales satisfactorias y realistas en el juego de rol (particularmente el Capítulo 3).
+La sensualidad es parte de su arsenal, pero no necesita entregarse a nadie para conseguir lo que desea. Prefiere alimentar el deseo, insinuar recompensas y dejar que sus víctimas construyan sus propias fantasías. Puede mostrarse distante, vulnerable o apasionada, adoptando el papel que mejor convenga a sus intereses. Como una araña en su telaraña, rara vez necesita perseguir a sus presas: ellas acuden voluntariamente, convencidas de que todavía controlan la situación.
 
-Awareness/Notice
-Endurance
-Human Perception
-Perform
-Personal Grooming
-Seduction
-Streetwise
-Wardrobe/Style
-Select (Brawling or Melee)
+Sin embargo, la mujer fatal no tiene por qué ser una belleza deslumbrante. El misterio, la inteligencia, la elegancia o una inocencia cuidadosamente fingida pueden resultar igual de irresistibles. Su verdadero talento consiste en descubrir qué necesita desesperadamente alguien y convencerlo de que solo ella puede proporcionárselo.
+
+En **Night City**, donde la carne se vende, los secretos se compran y la lealtad tiene fecha de caducidad, la _femme fatale_ se mueve como un depredador entre depredadores. Puede ser una espía corporativa, una estafadora de altos vuelos, una asesina de alquiler o una intermediaria que trafica con información comprometedora. Conoce el valor de una sonrisa, de una mentira susurrada al oído y de una grabación íntima en las manos equivocadas. No necesita desenfundar una pistola cuando puede conseguir que otro apriete el gatillo por ella.
+
+Pero incluso los depredadores necesitan aliados. Como edgerunner, la mujer fatal sabe que traicionar a sus compañeros puede ser una sentencia de muerte. Por eso reserva sus juegos más peligrosos para sus enemigos, aunque nunca deja de perseguir sus propios intereses. Quizá llegue a sentir verdadero afecto por alguien, pero en Night City el amor es una debilidad que otros pueden explotar. Y cuando llegue el momento de elegir entre sus sentimientos y su supervivencia, nadie puede estar seguro de qué camino tomará.
+
+## Habilidades
+Actuar, Armas cortas, Arreglo personal, Vestuario y estilo, Conocimiento de la calle, Idioma, Soborno
+
+## Talentos / Ventajas
+Belleza, Contactos
+
+----
+> _«No estoy en el negocio. Yo soy el negocio.» — Rachael, Blade Runner (1982)_
